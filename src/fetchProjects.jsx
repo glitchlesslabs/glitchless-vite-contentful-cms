@@ -4,7 +4,7 @@ import { createClient } from 'contentful';
 const client = createClient({
   space: 'zfeqpmuvzn1q',
   environment: 'master',
-  accessToken: 'UyjVHjjLxF2S40wQ_tqUlMEC5R32M39yFN-CdcQVP4k',
+  accessToken: import.meta.env.VITE_API_KEY,
 });
 
 export const useFetchProjects = () => {
